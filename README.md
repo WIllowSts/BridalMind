@@ -10,6 +10,14 @@ BridalMind — это интеллектуальный помощник, кот�
 
 Приложение имеет диалоговый интерфейс, созданный с помощью Gradio.
 
+## Скриншоты приложения
+
+### Основной интерфейс
+![BridalMind Main Interface](screenshots/main_interface.png)
+
+### Пример диалога
+![BridalMind Example Conversation](screenshots/example_conversation.png)
+
 ## Ключевые особенности
 
 - Извлечение текста из PDF-каталогов с помощью pdfplumber.
@@ -158,6 +166,13 @@ BridalMind is an intelligent assistant designed to answer questions about weddin
 Users can ask questions about dress prices, collections, descriptions, and available accessories. The system retrieves relevant catalogue information and generates context-aware answers using an LLM.
 
 The application provides a conversational interface built with Gradio.
+## Application Screenshots
+
+### Main Interface
+![BridalMind Main Interface](screenshots/main_interface.png)
+
+### Example Conversation
+![BridalMind Example Conversation](screenshots/example_conversation.png)
 
 ## Key Features
 
