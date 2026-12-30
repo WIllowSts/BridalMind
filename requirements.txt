@@ -1,0 +1,9 @@
+gradio
+sentence-transformers
+faiss-cpu
+groq
+mem0ai
+pdfplumber
+python-dotenv
+unidecode
+numpy
